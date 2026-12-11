@@ -19,7 +19,7 @@ on:
 jobs:
   build-ipa:
     name: 构建 IPA
-    runs-on: macos-14
+    runs-on: macos-latest
     concurrency:
       group: lxmusic-ipa
       cancel-in-progress: true
